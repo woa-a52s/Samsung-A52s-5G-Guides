@@ -77,65 +77,12 @@ Please follow the provided guide, then come back once you're done.
 
 ## Partitioning
 
-There are two methods to partition the device, choose a single option to continue.
+> [!WARNING]
+>
+> You will lose all your data when doing this operation!
+> Make sure to backup userdata before continuing.
+>
 
-<details>
-   <summary><strong>Option 1: Flashing an FFU file with prebuilt partitions</strong></summary> 
-<br>
-  
-- Extract the previously downloaded imageutility.zip archive on your computer.
-- Pick a preffered storage layout from this table and download the provided FFU file
-
-<strong>For 128GB storage variant:</strong>
-| Android space      | Windows space | FFU download                                                                             |
-| ------------------ | ------------- | ---------------------------------------------------------------------------------------- |
-| 80GB               | 26GB          | [LA80GB_WP26GB_128GB.ffu](../../Files/Prebuilt-partitions/128GB/LA80GB_WP26GB_128GB.ffu) |
-| 70GB               | 36GB          | [LA70GB_WP36GB_128GB.ffu](../../Files/Prebuilt-partitions/128GB/LA70GB_WP36GB_128GB.ffu) |
-| 60GB               | 46GB          | [LA60GB_WP46GB_128GB.ffu](../../Files/Prebuilt-partitions/128GB/LA60GB_WP46GB_128GB.ffu) |
-| 50GB               | 56GB          | [LA50GB_WP56GB_128GB.ffu](../../Files/Prebuilt-partitions/128GB/LA50GB_WP56GB_128GB.ffu) |
-| 40GB               | 66GB          | [LA40GB_WP66GB_128GB.ffu](../../Files/Prebuilt-partitions/128GB/LA40GB_WP66GB_128GB.ffu) |
-| 30GB               | 76GB          | [LA30GB_WP76GB_128GB.ffu](../../Files/Prebuilt-partitions/128GB/LA30GB_WP76GB_128GB.ffu) |
-| 20GB               | 86GB          | [LA20GB_WP86GB_128GB.ffu](../../Files/Prebuilt-partitions/128GB/LA20GB_WP86GB_128GB.ffu) |
-| 10GB               | 96GB          | [LA10GB_WP96GB_128GB.ffu](../../Files/Prebuilt-partitions/128GB/LA10GB_WP96GB_128GB.ffu) |
-
-<strong>For 256GB storage variant:</strong>
-| Android space      | Windows space | FFU download                                                                                 |
-| ------------------ | ------------- | -------------------------------------------------------------------------------------------- |
-| 190GB              | 35GB          | [LA190GB_WP35GB_256GB.ffu](../../Files/Prebuilt-partitions/256GB/LA190GB_WP35GB_256GB.ffu)   |
-| 170GB              | 55GB          | [LA170GB_WP55GB_256GB.ffu](../../Files/Prebuilt-partitions/256GB/LA170GB_WP55GB_256GB.ffu)   |
-| 150GB              | 75GB          | [LA150GB_WP75GB_256GB.ffu](../../Files/Prebuilt-partitions/256GB/LA150GB_WP75GB_256GB.ffu)   |
-| 130GB              | 95GB          | [LA130GB_WP95GB_256GB.ffu](../../Files/Prebuilt-partitions/256GB/LA130GB_WP95GB_256GB.ffu)   |
-| 110GB              | 115GB         | [LA110GB_WP115GB_256GB.ffu](../../Files/Prebuilt-partitions/256GB/LA110GB_WP115GB_256GB.ffu) |
-| 90GB               | 135GB         | [LA90GB_WP135GB_256GB.ffu](../../Files/Prebuilt-partitions/256GB/LA90GB_WP135GB_256GB.ffu)   |
-| 70GB               | 155GB         | [LA70GB_WP155GB_256GB.ffu](../../Files/Prebuilt-partitions/256GB/LA70GB_WP155GB_256GB.ffu)   |
-| 50GB               | 175GB         | [LA50GB_WP175GB_256GB.ffu](../../Files/Prebuilt-partitions/256GB/LA50GB_WP175GB_256GB.ffu)   |
-| 30GB               | 195GB         | [LA30GB_WP195GB_256GB.ffu](../../Files/Prebuilt-partitions/256GB/LA30GB_WP195GB_256GB.ffu)   |
-| 10GB               | 215GB         | [LA10GB_WP215GB_256GB.ffu](../../Files/Prebuilt-partitions/256GB/LA10GB_WP215GB_256GB.ffu)   |
-
-- Once you have acquired an .FFU file, place it in the extracted **imageutility** folder.
-
-FFU file needs to be flashed in the UFP mode in UEFI. To enter UFP mode, folow these steps:
-
-- Reboot the phone to UEFI
-- When UEFI starts to load, hold the volume up button until this shows up on your device:
-
-<img src="../images/A52s-FFU.png" width="280">
-
-On your Windows computer, open the `flash.cmd` file in the **imageutility** directory.
-
-The script will automatically find an .FFU file in the current directory and will prompt you to flash the file (Y/N). Type Y to continue.
-
-The FFU flashing process will start. If the flash is successful, you should see this on your device:
-
-<img src="../images/FFU-flash-success.png" width="280">
-
-After a successful flash, the script will prompt you to reboot the device (Y/N). Type Y to reboot, then hold Power + Volume Up buttons on the device to enter the TWRP recovery.
-</details>
-
-<details>
-   <summary><strong>Option 2: Manual partitioning</strong></summary> 
-<br>
-  
 - Extract the previously downloaded imageutility.zip archive on your computer.
 - Download the [LUNs_stock_online_fixed.ffu](../../Files/LUNs_stock_online_fixed.ffu) FFU file which will re-provision all LUNs and set the LUN0 online.
 - Once you have acquired an .FFU file, place it in the extracted **imageutility** folder.
