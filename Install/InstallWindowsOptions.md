@@ -10,7 +10,7 @@
 > We do not recommend you run this experimental firmware on a Galaxy A52s 5G device if it's your main phone, as potentially unexpected behaviour (including a device brickage) can occur, especially if you're not a very experienced end-user. This project is by any means not responsible for potential damage done to the device, end-user is responsible for his own actions. Consider yourself warned! 
 
 > [!CAUTION]
-> Only BIT-10 Bootloader version is supported. Installing Windows while having a lower or higher bootloader version **will brick your device**. Do not proceed if your BL version is anything other than BIT 10.
+> Only BIT-11 (BIT B) Bootloader version is supported. Installing Windows while having a lower or higher bootloader version **will brick your device**. Do not proceed if your BL version is anything other than BIT 11.
 
 There are three methods to install Windows:
 

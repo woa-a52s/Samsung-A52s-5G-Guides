@@ -18,9 +18,9 @@ Samsung Galaxy A52s 5G currently supports the following Windows Client OS versio
 | Windows 11 Version 21h2            | 22000        | Cobalt                   | WDDM 3.0                     | 1.33                     | ❌              | See Note (2)                    |
 | Windows 10 Version 22h1            | 19045        | Vibranium                | WDDM 2.7                     | 1.31                     | ❌              | See Note (2)                    |
 | Windows 10 Version 22h2            | 19046        | Vibranium                | WDDM 2.7                     | 1.31                     | ❌              | See Note (2)                    |
-| Windows 11 Version 22h2            | 22621        | Nickel                   | WDDM 3.1                     | 1.33                     | ❌              | See Note (2)                    |
-| Windows 11 Version 23h1            | 22621        | Nickel                   | WDDM 3.1                     | 1.33                     | ❌              | See Note (2)                    |
-| Windows 11 Version 23h2            | 22631        | Nickel                   | WDDM 3.1                     | 1.33                     | ❌              | See Note (2)                    |
+| Windows 11 Version 22h2            | 22621        | Nickel                   | WDDM 3.1                     | 1.33                     | ✅              | See Note (2)                    |
+| Windows 11 Version 23h1            | 22621        | Nickel                   | WDDM 3.1                     | 1.33                     | ✅              | See Note (2)                    |
+| Windows 11 Version 23h2            | 22631        | Nickel                   | WDDM 3.1                     | 1.33                     | ✅              | See Note (2)                    |
 | Windows 11 Version 24h2            | 26100        | Germanium                | WDDM 3.2                     | 1.33                     | ✅              |                                 |
 
 ❌: Not supported, important issues present
